@@ -25,6 +25,20 @@ const Collection = () => {
       description: "Detalle de bordado artesanal con firma Pedro Pascual",
       image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/5e08xmw2_IMG_5072.jpg",
       category: "Detalles Artesanales"
+    },
+    {
+      id: 4,
+      title: "Corsé Patchwork",
+      description: "Diseño estructurado en tonos tierra con técnica de patchwork en cuero",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/tbn97qub_IMG_5071.jpg",
+      category: "Corsetería"
+    },
+    {
+      id: 5,
+      title: "Camisa con Flecos",
+      description: "Camisa celeste con aplicación de flecos dorados artesanales en la espalda",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/j9ife0j2_IMG_5070.jpg",
+      category: "Alta Costura"
     }
   ];
 
