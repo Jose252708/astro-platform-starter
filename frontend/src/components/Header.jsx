@@ -32,7 +32,7 @@ const Header = () => {
             <img 
               src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/ih93a580_p.png" 
               alt="Pedro Pascual Logo" 
-              className="h-16 w-16 object-contain transition-transform duration-300 hover:scale-105"
+              className="h-24 w-24 md:h-28 md:w-28 object-contain transition-transform duration-300 hover:scale-105"
             />
           </div>
 
