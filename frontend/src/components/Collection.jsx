@@ -7,10 +7,10 @@ const Collection = () => {
   const collections = [
     {
       id: 1,
-      title: "Vestido Negro de Gala",
-      description: "Elegante diseño en satén negro con detalles artesanales en blanco",
-      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/eckfltzv_IMG_5075.PNG",
-      category: "Alta Costura"
+      title: "Túnica de Semana Santa",
+      description: "Túnica ceremonial en satén negro con bordados artesanales en blanco",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/u1a8ev14_IMG_5075.jpg",
+      category: "Túnicas Procesionales"
     },
     {
       id: 2,
