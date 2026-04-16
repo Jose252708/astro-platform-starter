@@ -28,10 +28,10 @@ const Collection = () => {
     },
     {
       id: 4,
-      title: "Corsé Patchwork",
-      description: "Diseño estructurado en tonos tierra con técnica de patchwork en cuero",
-      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/tbn97qub_IMG_5071.jpg",
-      category: "Corsetería"
+      title: "Vestido de Fiesta Burgundy",
+      description: "Elegante vestido color vino con escote asimétrico y volantes dramáticos",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/7ye5ifwg_30465e7c-bb26-42b9-9afb-be62800c3aef.JPG",
+      category: "Alta Costura"
     },
     {
       id: 5,

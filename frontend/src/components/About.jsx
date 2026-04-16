@@ -31,29 +31,32 @@ const About = () => {
         {/* Main Content */}
         <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
           {/* Left: Images */}
-          <div className="grid grid-cols-2 gap-4">
-            <div className="space-y-4">
-              <div className="overflow-hidden">
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/fx66a3bk_IMG_5076.jpg"
-                  alt="Pedro Pascual"
-                  className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
-                />
-              </div>
+          <div className="grid grid-cols-1 gap-4">
+            <div className="overflow-hidden">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/fx66a3bk_IMG_5076.jpg"
+                alt="Pedro Pascual"
+                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+              />
             </div>
-            <div className="space-y-4 pt-8">
-              <div className="overflow-hidden">
-                <img 
-                  src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/9pifhav0_IMG_5077.jpg"
-                  alt="Sistema Martí"
-                  className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
-                />
-              </div>
+            <div className="overflow-hidden">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/8pigosx8_21ac25b4-2385-4890-8ba6-63cd3cac907c.JPG"
+                alt="Pedro Pascual Diseñador"
+                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+              />
             </div>
           </div>
 
-          {/* Right: Content */}
-          <div>
+          {/* Right: Sistema Martí Image & Content */}
+          <div className="space-y-6">
+            <div className="overflow-hidden mb-6">
+              <img 
+                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/9pifhav0_IMG_5077.jpg"
+                alt="Sistema Martí"
+                className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
+              />
+            </div>
             <h2 className="text-4xl md:text-5xl font-serif text-[#1a1a1a] mb-6">
               El Atelier
             </h2>
