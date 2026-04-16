@@ -39,6 +39,13 @@ const Collection = () => {
       description: "Elegante vestido de novia con velo largo y acabados en encaje delicado",
       image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/eozv7kx3_traje%20boda.JPG",
       category: "Vestidos de Novia"
+    },
+    {
+      id: 6,
+      title: "Top Artístico Multicolor",
+      description: "Diseño único con aplicaciones geométricas en colores vibrantes sobre base negra",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/zhjlksmk_a917d15a-3bf0-4cca-9f10-4be144045535.JPG",
+      category: "Colección Exclusiva"
     }
   ];
 
