@@ -35,10 +35,10 @@ const Collection = () => {
     },
     {
       id: 5,
-      title: "Camisa con Flecos",
-      description: "Camisa celeste con aplicación de flecos dorados artesanales en la espalda",
-      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/j9ife0j2_IMG_5070.jpg",
-      category: "Alta Costura"
+      title: "Vestido de Novia",
+      description: "Elegante vestido de novia con velo largo y acabados en encaje delicado",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/eozv7kx3_traje%20boda.JPG",
+      category: "Vestidos de Novia"
     }
   ];
 
