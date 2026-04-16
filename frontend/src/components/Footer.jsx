@@ -10,7 +10,7 @@ const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           <div className="md:col-span-2">
             <img 
-              src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/ih93a580_p.png" 
+              src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/vb37hpkq_LOGOTIPO.JPG" 
               alt="Pedro Pascual" 
               className="h-20 w-20 object-contain mb-4"
             />

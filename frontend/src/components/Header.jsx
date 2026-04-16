@@ -30,7 +30,7 @@ const Header = () => {
         <div className="max-w-7xl mx-auto px-6 py-6 md:py-8 flex justify-center">
           <div className="cursor-pointer" onClick={() => scrollToSection('hero')}>
             <img 
-              src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/ih93a580_p.png" 
+              src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/vb37hpkq_LOGOTIPO.JPG" 
               alt="Pedro Pascual Logo" 
               className="h-32 md:h-40 w-auto object-contain transition-transform duration-300 hover:scale-105 drop-shadow-lg"
             />
