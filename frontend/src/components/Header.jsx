@@ -1,9 +1,14 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
+import { useLocation } from 'react-router-dom';
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  
+  // Ocultar header en páginas de producto
+  const isProductPage = location.pathname.startsWith('/producto/');
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,6 +25,11 @@ const Header = () => {
       setIsMobileMenuOpen(false);
     }
   };
+
+  // No renderizar header en páginas de producto
+  if (isProductPage) {
+    return null;
+  }
 
   return (
     <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${

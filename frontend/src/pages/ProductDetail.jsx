@@ -166,7 +166,7 @@ const ProductDetail = () => {
   }
 
   return (
-    <div className="min-h-screen bg-[#F5F0E5] pt-48 pb-24">
+    <div className="min-h-screen bg-[#F5F0E5] pt-12 pb-24">
       <div className="max-w-7xl mx-auto px-6">
         {/* Back Button */}
         <button 
