@@ -41,8 +41,8 @@ const About = () => {
             </div>
             <div className="overflow-hidden">
               <img 
-                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/8pigosx8_21ac25b4-2385-4890-8ba6-63cd3cac907c.JPG"
-                alt="Pedro Pascual Diseñador"
+                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/qou82nuh_8d8cee5f-30ff-4af1-8111-d8c82082da6d.JPG"
+                alt="Pedro Pascual Presentación"
                 className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
               />
             </div>
