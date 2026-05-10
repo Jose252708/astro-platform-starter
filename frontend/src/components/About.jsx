@@ -34,7 +34,7 @@ const About = () => {
           <div className="grid grid-cols-1 gap-4">
             <div className="overflow-hidden">
               <img 
-                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/fx66a3bk_IMG_5076.jpg"
+                src="https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/blrjlgh0_5dde1d7c-acbc-4451-b436-542134ad1af6.JPG"
                 alt="Pedro Pascual"
                 className="w-full h-auto object-cover hover:scale-105 transition-transform duration-700"
               />
