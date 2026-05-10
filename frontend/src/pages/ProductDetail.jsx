@@ -84,6 +84,17 @@ const ProductDetail = () => {
       features: ["Diseño artístico", "Aplicaciones geométricas", "Colores vibrantes", "Pieza única"],
       materials: "Base negra, aplicaciones multicolor",
       care: "Lavado a mano"
+    },
+    {
+      id: '7',
+      title: "Camiseta Básica",
+      description: "Colección de camisetas básicas Pedro Pascual en diferentes colores esenciales",
+      longDescription: "Línea de camisetas básicas con el sello Pedro Pascual. Disponibles en colores burgundy, azul, blanco y gris. Diseño minimalista con bordado discreto de la marca.",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/ohqaahok_8a9d2ec8-fe38-4b89-bb3b-82e817d528b0.JPG",
+      category: "Línea Básica",
+      features: ["4 colores disponibles", "Bordado de marca", "Corte moderno", "Algodón premium"],
+      materials: "100% Algodón de alta calidad",
+      care: "Lavado en máquina a 30°C"
     }
   ];
 

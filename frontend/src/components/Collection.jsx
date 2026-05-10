@@ -46,6 +46,13 @@ const Collection = () => {
       description: "Diseño único con aplicaciones geométricas en colores vibrantes sobre base negra",
       image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/zhjlksmk_a917d15a-3bf0-4cca-9f10-4be144045535.JPG",
       category: "Colección Exclusiva"
+    },
+    {
+      id: 7,
+      title: "Camiseta Básica",
+      description: "Colección de camisetas básicas Pedro Pascual en diferentes colores esenciales",
+      image: "https://customer-assets.emergentagent.com/job_fashion-identity-lab-1/artifacts/ohqaahok_8a9d2ec8-fe38-4b89-bb3b-82e817d528b0.JPG",
+      category: "Línea Básica"
     }
   ];
 
