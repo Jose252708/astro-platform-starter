@@ -70,7 +70,7 @@ const Collection = () => {
               key={item.id}
               className="group cursor-pointer animate-fade-in-up"
               style={{ animationDelay: `${index * 0.1}s` }}
-              onClick={() => setSelectedImage(item)}
+              onClick={() => window.location.href = `/producto/${item.id}`}
             >
               <div className="relative overflow-hidden bg-[#F5F0E5] aspect-[3/4] mb-4">
                 <img 

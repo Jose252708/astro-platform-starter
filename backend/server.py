@@ -1,12 +1,12 @@
-from fastapi import FastAPI, APIRouter
+from fastapi import FastAPI, APIRouter, HTTPException
 from dotenv import load_dotenv
 from starlette.middleware.cors import CORSMiddleware
 from motor.motor_asyncio import AsyncIOMotorClient
 import os
 import logging
 from pathlib import Path
-from pydantic import BaseModel, Field, ConfigDict
-from typing import List
+from pydantic import BaseModel, Field, ConfigDict, EmailStr
+from typing import List, Optional
 import uuid
 from datetime import datetime, timezone
 
@@ -37,6 +37,30 @@ class StatusCheck(BaseModel):
 class StatusCheckCreate(BaseModel):
     client_name: str
 
+# Inquiry Models
+class InquiryCreate(BaseModel):
+    productId: str
+    productTitle: str
+    name: str
+    email: EmailStr
+    phone: str
+    requestType: str
+    message: Optional[str] = ""
+
+class Inquiry(BaseModel):
+    model_config = ConfigDict(extra="ignore")
+    
+    id: str = Field(default_factory=lambda: str(uuid.uuid4()))
+    productId: str
+    productTitle: str
+    name: str
+    email: str
+    phone: str
+    requestType: str
+    message: str
+    status: str = "pending"
+    createdAt: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
+
 # Add your routes to the router instead of directly to app
 @api_router.get("/")
 async def root():
@@ -65,6 +89,51 @@ async def get_status_checks():
             check['timestamp'] = datetime.fromisoformat(check['timestamp'])
     
     return status_checks
+
+# Inquiry routes
+@api_router.post("/inquiries", response_model=Inquiry)
+async def create_inquiry(inquiry_data: InquiryCreate):
+    """Create a new product inquiry"""
+    inquiry_dict = inquiry_data.model_dump()
+    inquiry_obj = Inquiry(**inquiry_dict)
+    
+    try:
+        doc = inquiry_obj.model_dump()
+        doc['createdAt'] = doc['createdAt'].isoformat()
+        await db.inquiries.insert_one(doc)
+        return inquiry_obj
+    except Exception as e:
+        logger.error(f"Error creating inquiry: {e}")
+        raise HTTPException(status_code=500, detail="Error creating inquiry")
+
+@api_router.get("/inquiries", response_model=List[Inquiry])
+async def get_inquiries():
+    """Get all inquiries"""
+    try:
+        inquiries = await db.inquiries.find({}, {"_id": 0}).sort("createdAt", -1).to_list(1000)
+        for inquiry in inquiries:
+            if isinstance(inquiry.get('createdAt'), str):
+                inquiry['createdAt'] = datetime.fromisoformat(inquiry['createdAt'])
+        return inquiries
+    except Exception as e:
+        logger.error(f"Error fetching inquiries: {e}")
+        raise HTTPException(status_code=500, detail="Error fetching inquiries")
+
+@api_router.get("/inquiries/{inquiry_id}", response_model=Inquiry)
+async def get_inquiry(inquiry_id: str):
+    """Get a specific inquiry by ID"""
+    try:
+        inquiry = await db.inquiries.find_one({"id": inquiry_id}, {"_id": 0})
+        if not inquiry:
+            raise HTTPException(status_code=404, detail="Inquiry not found")
+        if isinstance(inquiry.get('createdAt'), str):
+            inquiry['createdAt'] = datetime.fromisoformat(inquiry['createdAt'])
+        return inquiry
+    except HTTPException:
+        raise
+    except Exception as e:
+        logger.error(f"Error fetching inquiry: {e}")
+        raise HTTPException(status_code=500, detail="Error fetching inquiry")
 
 # Include the router in the main app
 app.include_router(api_router)
